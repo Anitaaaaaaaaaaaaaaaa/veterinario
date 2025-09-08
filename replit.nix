@@ -1,5 +1,7 @@
 { pkgs }: {
     deps = [
+      pkgs.xorg.xorgserver
+      pkgs.xvfb-run
         pkgs.unzip
         pkgs.graalvm17-ce
         pkgs.maven

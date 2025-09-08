@@ -67,9 +67,9 @@ args = "JavaFX GUI App"
 name = "JavaFX GUI App"
 author = "agent"
 
+[workflows.workflow.metadata]
+outputType = "console"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "java --module-path javafx-sdk-18.0.2/lib --add-modules javafx.controls,javafx.fxml Main"
-
-[workflows.workflow.metadata]
-outputType = "vnc"
+args = "xvfb-run -a java --module-path javafx-sdk-18.0.2/lib --add-modules javafx.controls,javafx.fxml Main"
