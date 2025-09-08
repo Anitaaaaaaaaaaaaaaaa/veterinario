@@ -1,5 +1,7 @@
 { pkgs }: {
     deps = [
+      pkgs.curl
+      pkgs.sqlite
       pkgs.xorg.xorgserver
       pkgs.xvfb-run
         pkgs.unzip
